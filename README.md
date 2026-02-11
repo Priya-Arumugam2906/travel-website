@@ -1,4 +1,4 @@
-Travel Website 🌍
+Travel Website 
 
 This is a responsive Travel Website built using HTML, CSS, and JavaScript. The project focuses on creating a clean layout, smooth animations, and a user-friendly design for exploring travel destinations.
 
